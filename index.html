@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Text Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Dynamic Text Generator</h1>
+
+        <label>Enter Your Text:</label>
+        <textarea id="userText" placeholder="Type something here..."></textarea>
+
+        <label>Font Size:</label>
+        <select id="fontSize">
+            <option value="16px">Small</option>
+            <option value="24px">Medium</option>
+            <option value="36px">Large</option>
+            <option value="48px">Extra Large</option>
+        </select>
+
+        <label>Text Color:</label>
+        <input type="color" id="textColor" value="#0000ff">
+
+        <label>Background Color:</label>
+        <input type="color" id="bgColor" value="#ffff00">
+
+        <button onclick="generateText()">Generate</button>
+
+        <div id="output">Your text will appear here</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
